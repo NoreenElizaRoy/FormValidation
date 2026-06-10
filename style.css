@@ -1,0 +1,33 @@
+
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+  
+
+}.container{
+    background: lightblue;
+    padding:30px;
+    border-radius: 10px;
+    width:20%;
+}
+.username{
+    display:flex;
+    flex-direction: column;
+    width:50%;
+    gap:10px;
+}
+.details{
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+.bottom{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+h2{
+    text-align:center;
+}
